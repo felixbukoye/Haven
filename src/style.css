@@ -81,3 +81,4 @@
 .compact-heart{border:0;border-radius:50%;display:grid;place-items:center;background:white;color:#0E0E0E;box-shadow:var(--shadow-1)}:root[data-theme="dark"] .compact-heart:not(.saved){background:#E3E4DF;color:#22231F;box-shadow:none}
 
 .home-dara>.btn{display:flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap}.home-dara-copy{min-width:0}.home-search-pill{margin-bottom:18px}
+.single-chat-hide{display:none!important}.renter-main.single-chat-main{position:fixed;inset:0;width:100%;height:100vh;height:100dvh;max-width:none;margin:0;padding:0!important;overflow:hidden;z-index:30}.single-chat-main .messages-layout{height:100%;min-height:0;border-radius:0;box-shadow:none;display:block}.single-chat-main .message-thread-list,.single-chat-main .message-select-empty{display:none!important}.single-chat-main .conversation-pane{height:100%;min-height:0;border:0}.single-chat-main .conversation-back{display:grid;place-items:center}
