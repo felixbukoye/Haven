@@ -1,0 +1,2 @@
+import React,{createContext,useContext,useState} from 'react';import{initialStore}from'./data/mock';
+const Store=createContext(null);export function StoreProvider({children}){const[state,setState]=useState(()=>({...initialStore,theme:localStorage.getItem('haven-theme')||'light'}));const reset=()=>setState(s=>({...initialStore,theme:s.theme}));return <Store.Provider value={{...state,setState,reset}}>{children}</Store.Provider>}export const useStore=()=>useContext(Store);
