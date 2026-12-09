@@ -1,0 +1,1 @@
+export const formatMoney=(value)=>new Intl.NumberFormat('en-NG',{style:'currency',currency:'NGN',maximumFractionDigits:0}).format(value).replace('NGN','₦');export const formatMonthly=(value)=>`${formatMoney(Math.round(value/12/100)*100)} a month`;export const formatDate=(date)=>new Intl.DateTimeFormat('en-NG',{day:'numeric',month:'short',year:'numeric'}).format(new Date(date));
